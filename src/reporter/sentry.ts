@@ -99,6 +99,9 @@ function initSentry(dsn: string, bufferSize: number): void {
     dsn,
     defaultIntegrations: false,
     tracesSampleRate: 0,
+    // A stack trace would point at this reporter instead of the violation, and
+    // would turn each finding from a message into an exception.
+    attachStacktrace: false,
     transportOptions: { bufferSize },
     // Wrap the transport so we see every drop it records. The client passes its
     // own `recordDroppedEvent` into the factory; we tee it into our tally. This
