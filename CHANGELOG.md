@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.0.1
+
+### Internal Changes 🔧
+
+- (deps) Upgrade @sentry/node to 11.29.0 by @ryan953 in [#28](https://github.com/getsentry/sentry-refactor-tasks/pull/28)
+
 ## 1.0.0
 
 ### Breaking Changes 🛠
