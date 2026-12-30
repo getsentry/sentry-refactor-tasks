@@ -1,6 +1,6 @@
 {
   "name": "@sentry/refactor-tasks",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "private": false,
   "description": "LLM-powered code-convention scanner that reports refactor tasks to Sentry for Seer to fix",
   "keywords": [
